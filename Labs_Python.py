@@ -120,65 +120,97 @@
   
 #lab5
 
-passenger_age = 25
-ticket_confirmed = True
+# passenger_age = 25
+# ticket_confirmed = True
 
-if passenger_age >= 18 and ticket_confirmed:
-   print("Passenger Eligible for Travel")
+# if passenger_age >= 18 and ticket_confirmed:
+#    print("Passenger Eligible for Travel")
    
-confirmed_seat = False
-rac_seat = True
+# confirmed_seat = False
+# rac_seat = True
 
-if confirmed_seat or rac_seat:
-   print("Reservation Available")
+# if confirmed_seat or rac_seat:
+#    print("Reservation Available")
    
-ticket_cancelled = False
+# ticket_cancelled = False
 
-if not ticket_cancelled:
-   print("Ticket is Active")
+# if not ticket_cancelled:
+#    print("Ticket is Active")
    
-passenger_age = 65
-payment_completed = True
+# passenger_age = 65
+# payment_completed = True
 
-if passenger_age >= 60 and payment_completed:
-   print("Senior Citizen Reservation Approved")
+# if passenger_age >= 60 and payment_completed:
+#    print("Senior Citizen Reservation Approved")
    
-available_seats = 5
-payment_status = True
+# available_seats = 5
+# payment_status = True
 
-if available_seats > 0 and payment_status:
-   print("Ticket Confirmed Successfully")
-else:
-   print("Reservation Failed")
+# if available_seats > 0 and payment_status:
+#    print("Ticket Confirmed Successfully")
+# else:
+#    print("Reservation Failed")
    
-valid_id_proof = True
-booking_time_valid = True
+# valid_id_proof = True
+# booking_time_valid = True
 
-if valid_id_proof and booking_time_valid:
-   print("Tatkal Booking Allowed")
-else:
-   print("Tatkal Booking Denied")
+# if valid_id_proof and booking_time_valid:
+#    print("Tatkal Booking Allowed")
+# else:
+#    print("Tatkal Booking Denied")
    
-passenger_name = "Rahul Sharma"
-passenger_age = 30
-available_seats = 2
-payment_completed = True
-ticket_cancelled = False
+# passenger_name = "Rahul Sharma"
+# passenger_age = 30
+# available_seats = 2
+# payment_completed = True
+# ticket_cancelled = False
 
-if (
-   passenger_age >= 18 and
-   available_seats > 0 and
-   payment_completed and
-   not ticket_cancelled
-):
-   print("===================================")
-   print(" Indian Railways Reservation ")
-   print("===================================")
-   print("Passenger Name :", passenger_name)
-   print("Reservation Status : Confirmed")
-else:
-   print("Reservation Failed")
+# if (
+#    passenger_age >= 18 and
+#    available_seats > 0 and
+#    payment_completed and
+#    not ticket_cancelled
+# ):
+#    print("===================================")
+#    print(" Indian Railways Reservation ")
+#    print("===================================")
+#    print("Passenger Name :", passenger_name)
+#    print("Reservation Status : Confirmed")
+# else:
+#    print("Reservation Failed")
+
+#lab6
+
+total_seats = 5
+
+while total_seats > 0:
+    print("Seat Booked Successfully")
+    print("Remaining Seats:", total_seats - 1)
+    total_seats -= 1
+
+print("All Seats Are Filled")
+
+print("Available Seat Numbers:")
+
+for seat in range(1, 11):
+    print("Seat Number:", seat)
+    
+    total_seats = 5
 
 
+
+for booking in range(1, 10):
+
+    if booking > total_seats:
+        print("No Seats Available")
+        break
+
+    if booking == 3:
+        print("Checking Special Reservation")
+        continue
+
+    pass
+
+    print("Seat", booking, "Booked Successfully")
 
 
