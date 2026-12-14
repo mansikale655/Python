@@ -215,43 +215,75 @@
 
 #lab7
 
-passenger_name = "  rahul sharma  "
-train_name = "rajdhani express"
+# passenger_name = "  rahul sharma  "
+# train_name = "rajdhani express"
 
-print("Original Passenger Name:", passenger_name)
+# print("Original Passenger Name:", passenger_name)
 
-print("Uppercase Name:", passenger_name.upper())
+# print("Uppercase Name:", passenger_name.upper())
 
-print("Formatted Name:", passenger_name.strip().title())
+# print("Formatted Name:", passenger_name.strip().title())
 
-print("Train Name:", train_name.upper())
+# print("Train Name:", train_name.upper())
 
-updated_train = train_name.replace("rajdhani", "Vande Bharat")
+# updated_train = train_name.replace("rajdhani", "Vande Bharat")
 
-print("Updated Train Name:", updated_train)
+# print("Updated Train Name:", updated_train)
 
-passenger_name = "Priya Patel"
-train_number = 12951
-seat_number = "B2-45"
-fare = 1250
+# passenger_name = "Priya Patel"
+# train_number = 12951
+# seat_number = "B2-45"
+# fare = 1250
 
-print(f"Passenger Name : {passenger_name}")
-print(f"Train Number   : {train_number}")
-print(f"Seat Number    : {seat_number}")
-print(f"Ticket Fare    : ₹{fare}")
+# print(f"Passenger Name : {passenger_name}")
+# print(f"Train Number   : {train_number}")
+# print(f"Seat Number    : {seat_number}")
+# print(f"Ticket Fare    : ₹{fare}")
 
-ticket_id = "WRB24567"
+# ticket_id = "WRB24567"
 
-zone = ticket_id[0:2]
+# zone = ticket_id[0:2]
 
-coach = ticket_id[2:4]
+# coach = ticket_id[2:4]
 
-ticket_number = ticket_id[4:]
+# ticket_number = ticket_id[4:]
 
-print("Ticket ID:", ticket_id)
+# print("Ticket ID:", ticket_id)
 
-print("Railway Zone:", zone)
+# print("Railway Zone:", zone)
 
-print("Coach Number:", coach)
+# print("Coach Number:", coach)
 
-print("Ticket Number:", ticket_number)
+# print("Ticket Number:", ticket_number)
+
+#lab8
+
+passengers = ["Rahul Sharma", "Priya Patel", "Amit Verma"]
+
+print("Passenger Reservation List:")
+print(passengers)
+
+print("\nFirst Passenger:", passengers[0])
+
+print("Second Passenger:", passengers[1])
+
+print("Third Passenger:", passengers[2])
+
+passengers = ["Rahul Sharma", "Priya Patel", "Amit Verma"]
+
+print(passengers)
+
+passengers.append("Sneha Joshi")
+print(passengers)
+
+passengers.remove("Amit Verma")
+print(passengers)
+
+passengers.insert(1, "Rohan Mehta")
+print(passengers)
+
+removed_passenger = passengers.pop(2)
+print(passengers)
+
+print("\nUpdated Reservation List:")
+print(passengers)
