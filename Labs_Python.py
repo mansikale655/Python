@@ -258,32 +258,74 @@
 
 #lab8
 
-passengers = ["Rahul Sharma", "Priya Patel", "Amit Verma"]
+# passengers = ["Rahul Sharma", "Priya Patel", "Amit Verma"]
 
-print("Passenger Reservation List:")
-print(passengers)
+# print("Passenger Reservation List:")
+# print(passengers)
 
-print("\nFirst Passenger:", passengers[0])
+# print("\nFirst Passenger:", passengers[0])
 
-print("Second Passenger:", passengers[1])
+# print("Second Passenger:", passengers[1])
 
-print("Third Passenger:", passengers[2])
+# print("Third Passenger:", passengers[2])
 
-passengers = ["Rahul Sharma", "Priya Patel", "Amit Verma"]
+# passengers = ["Rahul Sharma", "Priya Patel", "Amit Verma"]
 
-print(passengers)
+# print(passengers)
 
-passengers.append("Sneha Joshi")
-print(passengers)
+# passengers.append("Sneha Joshi")
+# print(passengers)
 
-passengers.remove("Amit Verma")
-print(passengers)
+# passengers.remove("Amit Verma")
+# print(passengers)
 
-passengers.insert(1, "Rohan Mehta")
-print(passengers)
+# passengers.insert(1, "Rohan Mehta")
+# print(passengers)
 
-removed_passenger = passengers.pop(2)
-print(passengers)
+# removed_passenger = passengers.pop(2)
+# print(passengers)
 
-print("\nUpdated Reservation List:")
-print(passengers)
+# print("\nUpdated Reservation List:")
+# print(passengers)
+
+#lab9
+
+train = {
+    "Train_Number": 12951,
+    "Train_Name": "Mumbai Rajdhani Express",
+    "Source": "Mumbai",
+    "Destination": "Delhi",
+    "Available_Seats": 120
+}
+
+print("Train Information:")
+print(train)
+
+print("\nTrain Number:", train["Train_Number"])
+print("Train Name:", train["Train_Name"])
+print("Source Station:", train["Source"])
+print("Destination Station:", train["Destination"])
+print("Available Seats:", train["Available_Seats"])
+
+train = {
+    "Train_Number": 12951,
+    "Train_Name": "Mumbai Rajdhani Express",
+    "Available_Seats": 120
+}
+
+print(train)
+
+print("Train Name:", train["Train_Name"])
+print("Available Seats:", train["Available_Seats"])
+
+train["Available_Seats"] = 95
+print(train)
+
+train.update({"Platform": 4})
+print(train)
+
+train.pop("Platform")
+print(train)
+
+print("\nUpdated Train Record:")
+print(train)
