@@ -181,36 +181,77 @@
 
 #lab6
 
-total_seats = 5
+# total_seats = 5
 
-while total_seats > 0:
-    print("Seat Booked Successfully")
-    print("Remaining Seats:", total_seats - 1)
-    total_seats -= 1
+# while total_seats > 0:
+#      print("Seat Booked Successfully")
+#      print("Remaining Seats:", total_seats - 1)
+#      total_seats -= 1
 
-print("All Seats Are Filled")
+# print("All Seats Are Filled")
 
-print("Available Seat Numbers:")
+# print("Available Seat Numbers:")
 
-for seat in range(1, 11):
-    print("Seat Number:", seat)
+# for seat in range(1, 11):
+#     print("Seat Number:", seat)
     
-    total_seats = 5
+#     total_seats = 5
 
 
 
-for booking in range(1, 10):
+# for booking in range(1, 10):
 
-    if booking > total_seats:
-        print("No Seats Available")
-        break
+#     if booking > total_seats:
+#         print("No Seats Available")
+#         break
 
-    if booking == 3:
-        print("Checking Special Reservation")
-        continue
+#     if booking == 3:
+#         print("Checking Special Reservation")
+#         continue
 
-    pass
+#     pass
 
-    print("Seat", booking, "Booked Successfully")
+#     print("Seat", booking, "Booked Successfully")
 
+#lab7
 
+passenger_name = "  rahul sharma  "
+train_name = "rajdhani express"
+
+print("Original Passenger Name:", passenger_name)
+
+print("Uppercase Name:", passenger_name.upper())
+
+print("Formatted Name:", passenger_name.strip().title())
+
+print("Train Name:", train_name.upper())
+
+updated_train = train_name.replace("rajdhani", "Vande Bharat")
+
+print("Updated Train Name:", updated_train)
+
+passenger_name = "Priya Patel"
+train_number = 12951
+seat_number = "B2-45"
+fare = 1250
+
+print(f"Passenger Name : {passenger_name}")
+print(f"Train Number   : {train_number}")
+print(f"Seat Number    : {seat_number}")
+print(f"Ticket Fare    : ₹{fare}")
+
+ticket_id = "WRB24567"
+
+zone = ticket_id[0:2]
+
+coach = ticket_id[2:4]
+
+ticket_number = ticket_id[4:]
+
+print("Ticket ID:", ticket_id)
+
+print("Railway Zone:", zone)
+
+print("Coach Number:", coach)
+
+print("Ticket Number:", ticket_number)
