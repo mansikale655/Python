@@ -506,91 +506,159 @@
 
 #lab13
 
-discount_fare = lambda fare: fare - 200
+# discount_fare = lambda fare: fare - 200
 
-print("Discounted Fare :", discount_fare(2500))
+# print("Discounted Fare :", discount_fare(2500))
 
-ticket_fares = [2500, 800, 3200, 600]
+# ticket_fares = [2500, 800, 3200, 600]
 
-updated_fares = list(
+# updated_fares = list(
 
-   map(
-       lambda fare: fare + 100,
-       ticket_fares))
+#    map(
+#        lambda fare: fare + 100,
+#        ticket_fares))
 
-print(updated_fares)
+# print(updated_fares)
 
-reservation_status = [
-   "Confirmed",
-   "Waiting",
-   "Confirmed",
-   "RAC"]
+# reservation_status = [
+#    "Confirmed",
+#    "Waiting",
+#    "Confirmed",
+#    "RAC"]
 
-confirmed_tickets = list(
-   filter(
-       lambda status: status == "Confirmed",
-       reservation_status))
+# confirmed_tickets = list(
+#    filter(
+#        lambda status: status == "Confirmed",
+#        reservation_status))
 
-print(confirmed_tickets)
+# print(confirmed_tickets)
 
-passengers = [
-   "Rahul Sharma",
-   "Priya Singh",
-   "Amit Verma"]
+# passengers = [
+#    "Rahul Sharma",
+#    "Priya Singh",
+#    "Amit Verma"]
 
-seats = [
-   "B1-21",
-   "B1-22",
-   "B1-23"]
+# seats = [
+#    "B1-21",
+#    "B1-22",
+#    "B1-23"]
 
-reservation_data = list(
-   zip(passengers, seats))
+# reservation_data = list(
+#    zip(passengers, seats))
 
-print(reservation_data)
+# print(reservation_data)
 
-passenger_list = [
-   "Rahul Sharma",
-   "Priya Singh",
-   "Amit Verma"]
+# passenger_list = [
+#    "Rahul Sharma",
+#    "Priya Singh",
+#    "Amit Verma"]
 
-for index, passenger in enumerate(passenger_list):
-   print(index, passenger)
+# for index, passenger in enumerate(passenger_list):
+#    print(index, passenger)
    
-ticket_fares = [2500, 800, 3200, 600]
+# ticket_fares = [2500, 800, 3200, 600]
 
-valid_fares = list(
-   filter(
-       lambda fare: fare > 1000,
-       ticket_fares))
+# valid_fares = list(
+#    filter(
+#        lambda fare: fare > 1000,
+#        ticket_fares))
 
-final_fares = list(
-   map(
-       lambda fare: fare + 100,
-       valid_fares))
+# final_fares = list(
+#    map(
+#        lambda fare: fare + 100,
+#        valid_fares))
 
-passengers = ["Rahul", "Priya", "Amit"]
-seats = ["S1", "S2", "S3"]
-fares = [2500, 1800, 3200]
+# passengers = ["Rahul", "Priya", "Amit"]
+# seats = ["S1", "S2", "S3"]
+# fares = [2500, 1800, 3200]
 
-reservation_data = list(
-   zip(passengers, seats, fares))
+# reservation_data = list(
+#    zip(passengers, seats, fares))
 
-print("===================================")
-print(" Railway Reservation Report ")
-print("===================================")
+# print("===================================")
+# print(" Railway Reservation Report ")
+# print("===================================")
 
-for index, data in enumerate(reservation_data):
+# for index, data in enumerate(reservation_data):
 
-   passenger, seat, fare = data
+#    passenger, seat, fare = data
 
-   final_fare = (lambda x: x - 100)(fare)
+#    final_fare = (lambda x: x - 100)(fare)
 
-   print("Reservation ID :", index + 1)
-   print("Passenger :", passenger)
-   print("Seat :", seat)
-   print("Final Fare :", final_fare)
-   print("-----------------------------------")
+#    print("Reservation ID :", index + 1)
+#    print("Passenger :", passenger)
+#    print("Seat :", seat)
+#    print("Final Fare :", final_fare)
+#    print("-----------------------------------")
+ 
+#lab14
+
+class Train:
+
+   train_name = "Rajdhani Express"
+   source_station = "Mumbai"
+   destination_station = "Delhi"
    
+train1 = Train()
+
+print("Train Name :", train1.train_name)
+print("Source Station :", train1.source_station)
+print("Destination Station :", train1.destination_station)
+
+class Passenger:
+
+    passenger_name = "Rahul Sharma"
+    seat_number = "B1-21"
+
+    def display_ticket(self):
+
+        print("Passenger Name :", self.passenger_name)
+        print("Seat Number :", self.seat_number)
+        print("Reservation Confirmed")
+        
+passenger1 = Passenger()
+
+passenger1.display_ticket()
+
+class Reservation:
+
+   train_name = "Shatabdi Express"
+
+   def reservation_status(self):
+     print("Reservation Confirmed")
+     
+ticket1 = Reservation()
+ticket2 = Reservation()
+
+print(ticket1.train_name)
+ticket1.reservation_status()
+
+print(ticket2.train_name)
+ticket2.reservation_status()
+
+class RailwayReservation:
+
+   train_name = "Rajdhani Express"
+   passenger_name = "Priya Singh"
+   seat_number = "A1-21"
+   ticket_price = 2450
+
+   def display_ticket(self):
+
+       print("===================================")
+       print(" Railway Reservation Ticket ")
+       print("===================================")
+       print("Passenger Name :", self.passenger_name)
+       print("Train Name :", self.train_name)
+       print("Seat Number :", self.seat_number)
+       print("Ticket Price :", self.ticket_price)
+       print("Reservation Status : Confirmed")
+       
+ticket = RailwayReservation()
+
+ticket.display_ticket()
+
+  
 
 
 
